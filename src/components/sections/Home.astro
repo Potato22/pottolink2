@@ -10,6 +10,8 @@ import MediaCard from "../MediaCard.astro";
     <div class="menuMessageBox mini">Welcome!</div>
   </div>
 
+  <!-- MARK: About -->
+
   <Gridbox id="about">
     <CardObject
       image={{
@@ -87,9 +89,9 @@ import MediaCard from "../MediaCard.astro";
       size="superWide"
     />
   </Gridbox>
-
-<!-- ------------------------------------------------------------------------------------------------------------------- -->
-<!-- ------------------------------------------------------------------------------------------------------------------- -->
+  
+  <!-- MARK: Gallery -->
+  
   <Gridbox deflateBottom id="gall">
     <CardObject
       isTextCard
@@ -101,7 +103,12 @@ import MediaCard from "../MediaCard.astro";
       fontOverrideContent="var(--contentSecondary)"
       isInvisible
     />
-    <CardObject isLinkCard href="./gallery" href_target="_self" title="Take me there" />
+    <CardObject
+      isLinkCard
+      href="./gallery"
+      href_target="_self"
+      title="Take me there"
+    />
   </Gridbox>
 
   <B2GalleryIndex />
@@ -119,8 +126,8 @@ import MediaCard from "../MediaCard.astro";
     </div>
   </a>
 
-<!-- ------------------------------------------------------------------------------------------------------------------- -->
-<!-- ------------------------------------------------------------------------------------------------------------------- -->
+  <!-- MARK: Commission -->
+
   <Gridbox deflateBottom id="comm">
     <CardObject
       isTextCard
@@ -199,11 +206,15 @@ import MediaCard from "../MediaCard.astro";
       }}
       size="mediumWide"
     />
-    <CardObject isLinkCard href="https://commission.pottoart.uk" title="Order one" />
+    <CardObject
+      isLinkCard
+      href="https://commission.pottoart.uk"
+      title="Order one"
+    />
   </Gridbox>
 
-<!-- ------------------------------------------------------------------------------------------------------------------- -->
-<!-- ------------------------------------------------------------------------------------------------------------------- -->
+  <!-- MARK: Trivia -->
+   
   <Gridbox deflateBottom id="Trivia">
     <CardObject
       isTextCard
@@ -230,7 +241,7 @@ import MediaCard from "../MediaCard.astro";
       title="Who?"
       titleSize="mediumWide"
       content=`
-    Hello, Potto here. Firstly, I appreciate your time to check this "hub"! I consider myself a hobbyist artist who draws pretty ponies in a pretty environment out of sheer enjoyment. I don't look forward into the My Little Pony fandom that much, rather I just enjoy doing just the ponies (primarily Original Characters). Although I do enjoy doing other things too. Either that's 3D work, sound/music and webdev.
+    It's Potto, pot, poob, what have you. You came here probably already figured that I draw ... and do other various things. Hence this website. I enjoy drawing pretty things. As a bonus I do work with 3D too. Music? who
     `
       size="wide"
     />
@@ -283,12 +294,192 @@ import MediaCard from "../MediaCard.astro";
     />
   </Gridbox>
 
-  <Gridbox>
+  <!-- <Gridbox>
     <MediaCard
       video={{
         src: "/content/modesig/rat.mp4",
         alt: "This page is still wip, this rat should suffice for now.",
-        volume: .5
+        volume: 0.5,
+      }}
+    />
+  </Gridbox> -->
+
+  <!-- MARK: 3D -->
+   <Gridbox deflateBottom id="3d">
+    <CardObject
+      isTextCard
+      size="superWide"
+      title="(THREE)D"
+      titleSize="mediumWide"
+      content="<i>::Wow it's.. 3 dimensional?</i>"
+      contentSize="small"
+      fontOverrideContent="var(--contentSecondary)"
+      isInvisible
+    />
+  </Gridbox>
+
+  <Gridbox deflateTop>
+    <MediaCard
+      size="big"
+      video={{
+        src: "/content/3d/neonixEasy.webm",
+        alt: "An advert-like presentation of a custom nixie tube clock design.",
+        volume: 0.5,
+      }}
+    />
+    <MediaCard
+      video={{
+        src: "/content/3d/curt.webm",
+        alt: "Fabric curtain simulation demo in an indoor setting.",
+        volume: 0.5,
+      }}
+    />
+    <MediaCard
+      image={{
+        src: "/content/3d/qublast.jpg",
+        alt: "'QUBLAST' Inspired by the hacking tool alike 'FLipper Zero' combined with a mini oscilloscope multimeter/multitool.",
+        position: "center",
+      }}
+    />
+    <MediaCard
+      size="mediumWide"
+      image={{
+        src: "/content/3d/muzen.jpg",
+        alt: "A love letter to Muzen's 'Wild Jeep' Bluetooth speaker design bonus with a pile of my nixie tube models next to it.",
+        position: "center",
+      }}
+    />
+    <MediaCard
+      video={{
+        src: "/content/3d/rob.webm",
+        alt: "Modelling challenge of a spherical robot.",
+      }}
+    />
+    <MediaCard
+      size="mediumWide"
+      video={{
+        src: "/content/3d/coolfab.webm",
+        alt: "Very detailed towel-like fabric along with its cloth physics.",
+      }}
+    />
+    <MediaCard
+      size="tall"
+      image={{
+        src: "/content/3d/ng1.jpg",
+        alt: "Previous work at Dampu Design: Nestle Goodnes product showcase render",
+      }}
+    />
+    <MediaCard
+      size="big"
+      video={{
+        src: "/content/3d/nnDebug.webm",
+        alt: "An advert-like presentation of a custom nixie tube clock design.",
+        volume: 0.5,
+      }}
+    />
+    <MediaCard
+      size="tall"
+      video={{
+        src: "/content/3d/goodnes_final.webm",
+        alt: "Product showcase animation for Nestle Goodnes at Dampu Design.",
+      }}
+    />
+    <MediaCard
+      video={{
+        src: "/content/3d/neonix.webm",
+        alt: "'Neo-Classic' Design numerical nixie tube with functional controller.",
+      }}
+    />
+    <MediaCard
+      size="superWide"
+      video={{
+        src: "/content/3d/XMB.webm",
+        alt: "A 3D recreation of the classic PlayStation XMB menu.",
+      }}
+    />
+  </Gridbox>
+
+  <!-- MARK: motion design -->
+   <Gridbox deflateBottom id="motion_design">
+    <CardObject
+      isTextCard
+      size="superWide"
+      title="Motion Design & Graphics"
+      titleSize="mediumWide"
+      content="<i>::I lost count how many times illustrator and ae crashed on me. No, inkscape is no better, nor the vibecoded after effects clone.</i>"
+      contentSize="small"
+      fontOverrideContent="var(--contentSecondary)"
+      isInvisible
+    />
+  </Gridbox>
+  <Gridbox deflateTop>
+    <MediaCard
+      size="tall"
+      video={{
+        src: "/content/modesig/moonlight.webm",
+        alt: `Unconventional dynamic music visualizer out of the song 'Moonlight' by 7dB, syncing the song by a literal bpm clock on the bottom left I added. and add several unique quirks on some synth instruments or song progression.`,
+        volume: 0.15,
+      }}
+    />
+    <MediaCard
+      size="big"
+      video={{
+        src: "/content/modesig/envelope.webm",
+        alt: `Typography animation of a fictional company name "Envelope"`,
+        volume: 0.5,
+      }}
+    />
+    <MediaCard
+      video={{
+        src: "/content/modesig/hoovesies.webm",
+        alt: `"Hoovesies" by VyletPony, Unconventional music visualizer using a visual break down of the music composition`,
+        volume: 0.5,
+      }}
+    />
+    <MediaCard
+      video={{
+        src: "/content/modesig/c.webm",
+        alt: `Motion design improvisation out of a letter 'C'.`,
+        volume: 0.5,
+      }}
+    />
+    <MediaCard
+      video={{
+        src: "/content/modesig/retroux.webm",
+        alt: `Authentic mockup of old-school retro-futuristic game settings UIX`,
+        volume: 0.5,
+      }}
+    />
+    <MediaCard
+    size="tall"
+      video={{
+        src: "/content/modesig/jh.webm",
+        alt: `One day I woke up and decided to make one of my good friend's an animated logo out of nowhere.`,
+        volume: 0.5,
+      }}
+    />
+    <MediaCard
+      size="big"
+      video={{
+        src: "/content/modesig/imightbeabeliever.webm",
+        alt: `"I Might Be a Believer" by Paper Idol, Typography music video using mixed media of both 2D and 3D elements`,
+        volume: 0.5,
+      }}
+    />
+    <MediaCard
+      size="mediumWide"
+      video={{
+        src: "/content/modesig/debug_demo.webm",
+        alt: `A believably animated debug/diagnostic screen of the NeoNix nixie tube clock project`,
+        volume: 0.5,
+      }}
+    />
+    <MediaCard
+    size="mediumWide"
+      video={{
+        src: "/content/modesig/ps5.webm",
+        alt: `PS5 crash screen. I can't remember why I went my way out to make this.`,
+        volume: 0.5,
       }}
     />
   </Gridbox>
