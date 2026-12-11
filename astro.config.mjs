@@ -9,7 +9,6 @@ export default defineConfig({
     site: 'https://pottoart.uk',
 
     //base: 'commission' //repo name
-    //does fucking nothing.
     markdown: {
         syntaxHighlight: "shiki",
         shikiConfig: {
