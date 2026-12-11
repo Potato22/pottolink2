@@ -390,8 +390,9 @@
           const imageURL = URL.createObjectURL(await response.blob());
           const link = document.createElement("a");
           link.href = imageURL;
+          const imagePath = decodeURIComponent(new URL(imgSrc).pathname);
           link.download =
-            new URL(imgSrc).pathname.split("/").pop() || "image.png";
+            imagePath.split("/").filter(Boolean).pop() || "image.png";
           document.body.appendChild(link);
           link.click();
           document.body.removeChild(link);
