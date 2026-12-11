@@ -367,8 +367,8 @@ async function fetchDisplay(): Promise<any[]> {
         const timeoutId = setTimeout(() => controller.abort(), 30000);
 
         const response = await fetch(
-            "http://127.0.0.1:8787/api/v1/list_all_files?maxFileCount=2000",
-            // "https://pottob2-dispgallery.pottoart.workers.dev/api/v1/list_all_files?maxFileCount=2000",
+            // "http://127.0.0.1:8787/api/v1/list_all_files?maxFileCount=2000",
+            "https://pottob2-dispgallery.pottoart.workers.dev/api/v1/list_all_files?maxFileCount=2000",
 
             //maxFileCount might get deprecated I can't be arsed
             { signal: controller.signal }
