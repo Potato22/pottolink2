@@ -373,19 +373,31 @@
       }
     });
 
-    getFileButton.addEventListener("click", (e) => {
+    getFileButton.addEventListener("click", async (e) => {
       e.stopPropagation();
       if (isVideo) {
-        return // nah
+        return // no videos for you
       } else {
         const imgSrc = imageSlot.dataset.losslessURL || imageSlot.src;
-        const link = document.createElement("a");
-        link.target = "_blank";
-        link.href = imgSrc;
-        link.download = imgSrc.split("/").pop() || "image.png";
-        document.body.appendChild(link);
-        link.click();
-        document.body.removeChild(link);
+        try {
+          const response = await fetch(imgSrc);
+          if (!response.ok) {
+            throw new Error(`Image request failed with status ${response.status}`);
+          }
+
+          const imageURL = URL.createObjectURL(await response.blob());
+          const link = document.createElement("a");
+          link.href = imageURL;
+          link.download =
+            new URL(imgSrc).pathname.split("/").pop() || "image.png";
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+          setTimeout(() => URL.revokeObjectURL(imageURL), 1000);
+        } catch (error) {
+          // console.error("Failed to download image:", error);
+          pushToast(`Uh oh, can't download right now. <br><span style="font-size: 0.8em; font-family: var(--contentSecondary);">${error}</span>`, 3000);
+        }
       }
     });
   }
